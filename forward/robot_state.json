@@ -1,7 +1,7 @@
 {
   "crypto": {
     "otkrytye": {},
-    "posledniy_den": 1796774400
+    "posledniy_den": 1796860800
   },
   "gold": {
     "pending": {
@@ -460,6 +460,19 @@
         "exit_ts": "2026-12-04T03:00:00+00:00",
         "result_r": 1.9411,
         "outcome": "TP"
+      },
+      "XAGUSD:2026-12-11T01:00:00+00:00": {
+        "instrument": "XAGUSD",
+        "direction": "SHORT",
+        "entry": 42.94499969482422,
+        "sl": 43.369998931884766,
+        "tp1": 42.095001220703125,
+        "costs_r": 0.0591,
+        "candle3_ts": "2026-12-11T01:00:00+00:00",
+        "confirm_deadline_hour": 5,
+        "confirm_date": "2026-12-11",
+        "threshold": 42.76499938964844,
+        "csv_id": 33
       }
     }
   }

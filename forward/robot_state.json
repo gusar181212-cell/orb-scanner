@@ -1,7 +1,7 @@
 {
   "crypto": {
     "otkrytye": {},
-    "posledniy_den": 1796860800
+    "posledniy_den": 1796947200
   },
   "gold": {
     "pending": {
@@ -472,7 +472,15 @@
         "confirm_deadline_hour": 5,
         "confirm_date": "2026-12-11",
         "threshold": 42.76499938964844,
-        "csv_id": 33
+        "csv_id": 33,
+        "confirmed": true,
+        "real_entry": 42.619998931884766,
+        "entered": true,
+        "confirm_ts": "2026-12-11T02:00:00+00:00",
+        "closed": true,
+        "exit_ts": "2026-12-11T07:00:00+00:00",
+        "result_r": -1.0591,
+        "outcome": "SL"
       }
     }
   }

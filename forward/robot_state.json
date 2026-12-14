@@ -493,7 +493,11 @@
         "confirm_deadline_hour": 5,
         "confirm_date": "2026-12-14",
         "threshold": 43.46500015258789,
-        "csv_id": 34
+        "csv_id": 34,
+        "confirmed": false,
+        "real_entry": null,
+        "entered": true,
+        "confirm_ts": "2026-12-14T02:00:00+00:00"
       }
     }
   }

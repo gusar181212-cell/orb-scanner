@@ -587,6 +587,19 @@
         "real_entry": null,
         "entered": true,
         "confirm_ts": "2026-12-17T02:00:00+00:00"
+      },
+      "XAGUSD:2026-12-18T01:00:00+00:00": {
+        "instrument": "XAGUSD",
+        "direction": "SHORT",
+        "entry": 43.375,
+        "sl": 43.654998779296875,
+        "tp1": 42.81500244140625,
+        "costs_r": 0.0906,
+        "candle3_ts": "2026-12-18T01:00:00+00:00",
+        "confirm_deadline_hour": 5,
+        "confirm_date": "2026-12-18",
+        "threshold": 43.279998779296875,
+        "csv_id": 40
       }
     }
   }

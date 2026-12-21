@@ -620,7 +620,11 @@
         "confirm_deadline_hour": 5,
         "confirm_date": "2026-12-21",
         "threshold": 3685.89990234375,
-        "csv_id": 41
+        "csv_id": 41,
+        "confirmed": true,
+        "real_entry": 3668.5,
+        "entered": true,
+        "confirm_ts": "2026-12-21T02:00:00+00:00"
       },
       "XAGUSD:2026-12-21T01:00:00+00:00": {
         "instrument": "XAGUSD",
@@ -633,7 +637,11 @@
         "confirm_deadline_hour": 5,
         "confirm_date": "2026-12-21",
         "threshold": 43.36000061035156,
-        "csv_id": 42
+        "csv_id": 42,
+        "confirmed": true,
+        "real_entry": 43.165000915527344,
+        "entered": true,
+        "confirm_ts": "2026-12-21T02:00:00+00:00"
       }
     }
   }

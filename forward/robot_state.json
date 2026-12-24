@@ -718,6 +718,32 @@
         "real_entry": null,
         "entered": true,
         "confirm_ts": "2026-12-23T02:00:00+00:00"
+      },
+      "XAUUSD:2026-12-24T01:00:00+00:00": {
+        "instrument": "XAUUSD",
+        "direction": "SHORT",
+        "entry": 3636.5,
+        "sl": 3641.0,
+        "tp1": 3627.5,
+        "costs_r": 0.4727,
+        "candle3_ts": "2026-12-24T01:00:00+00:00",
+        "confirm_deadline_hour": 5,
+        "confirm_date": "2026-12-24",
+        "threshold": 3621.39990234375,
+        "csv_id": 47
+      },
+      "XAGUSD:2026-12-24T01:00:00+00:00": {
+        "instrument": "XAGUSD",
+        "direction": "SHORT",
+        "entry": 42.209999084472656,
+        "sl": 42.29999923706055,
+        "tp1": 42.029998779296875,
+        "costs_r": 0.2744,
+        "candle3_ts": "2026-12-24T01:00:00+00:00",
+        "confirm_deadline_hour": 5,
+        "confirm_date": "2026-12-24",
+        "threshold": 41.849998474121094,
+        "csv_id": 48
       }
     }
   }

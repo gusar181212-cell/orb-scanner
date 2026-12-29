@@ -1,7 +1,7 @@
 {
   "crypto": {
     "otkrytye": {},
-    "posledniy_den": 1798329600
+    "posledniy_den": 1798416000
   },
   "gold": {
     "pending": {
@@ -786,6 +786,19 @@
         "real_entry": 41.93000030517578,
         "entered": true,
         "confirm_ts": "2026-12-28T02:00:00+00:00"
+      },
+      "XAUUSD:2026-12-29T01:00:00+00:00": {
+        "instrument": "XAUUSD",
+        "direction": "SHORT",
+        "entry": 3618.39990234375,
+        "sl": 3628.0,
+        "tp1": 3599.19970703125,
+        "costs_r": 0.2205,
+        "candle3_ts": "2026-12-29T01:00:00+00:00",
+        "confirm_deadline_hour": 5,
+        "confirm_date": "2026-12-29",
+        "threshold": 3613.699951171875,
+        "csv_id": 51
       }
     }
   }
